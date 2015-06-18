@@ -7,7 +7,7 @@ To install similarity, follow these steps.
 
 # Installation
 
-* in the `dist` folder you will find a distribution archive file
+* in the `dist` folder you will find a distribution archive file.
 * unzip the distribution archive and execute each SQL file in order in the database you wish to load the functions into.
 
 # Installation using the Ant build file
@@ -16,6 +16,6 @@ To install similarity, follow these steps.
 * Edit the configuration settings in this file as per the instructions commented within the file. In particular you will have to set the database connection scripts 
 * Execute [Apache Ant](https://ant.apache.org/) from the root of the project with the following option
 
-	ant install
+	`ant install`
 	
 This will execute the installation scripts against the database and run a test script to make sure all functions have been installed. 
